@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicholas Keth — I make games for fun</title>
+  <meta name="description" content="Nicholas Keth makes games for fun. Explore Sky Command, a top-down air traffic control game built with Kotlin and Jetpack Compose.">
+  <meta name="theme-color" content="#07110f">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://kethnicholas-web.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nicholas Keth">
+  <meta property="og:url" content="https://kethnicholas-web.github.io/">
+  <meta property="og:title" content="Nicholas Keth — I make games for fun">
+  <meta property="og:description" content="A game maker turning curious ideas into playable little worlds. Currently building Sky Command.">
+  <meta property="og:image" content="https://kethnicholas-web.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nicholas Keth — I make games for fun, next to a retro radar graphic">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nicholas Keth — I make games for fun">
+  <meta name="twitter:description" content="A game maker turning curious ideas into playable little worlds. Currently building Sky Command.">
+  <meta name="twitter:image" content="https://kethnicholas-web.github.io/assets/img/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Nicholas Keth, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-opacity=".38" stroke-width="1.6"/>
+            <circle cx="16" cy="16" r="5.5" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>
+            <path d="M16 16V5a11 11 0 0 1 9.2 5.4L16 16Z" fill="currentColor" fill-opacity=".28"/>
+            <path d="M16 16l9.2-5.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="20.5" cy="21" r="2.3" fill="#ffb454"/>
+            <circle cx="16" cy="16" r="1.7" fill="#f3f0df"/>
+          </svg>
+        </span>
+        <span class="brand-name">Nicholas Keth</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#scope">On the scope</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/kethnicholas-web" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <button class="btn btn-small btn-outline" type="button" data-share>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="15" cy="4.5" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="5" cy="10" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="15" cy="15.5" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+          <path d="m7 9 6-3.5M7 11l6 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Share</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span> Nicholas Keth · Game maker</p>
+          <h1 class="hero-title reveal" style="--delay: 70ms">
+            I make games
+            <span class="hero-title-accent">for fun.</span>
+          </h1>
+          <p class="hero-lede reveal" style="--delay: 140ms">
+            Hi, I'm Nicholas Keth — a game maker who loves turning curious ideas into playable little worlds. No big studio, just code, pixels, and a healthy obsession with what makes a game feel good.
+          </p>
+          <div class="hero-actions reveal" style="--delay: 210ms">
+            <a class="btn btn-primary" href="#scope">
+              See what's on the radar
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 4v11m0 0 4.5-4.5M10 15l-4.5-4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" data-share>
+              Share this site
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6m0 0H8m6 0v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <dl class="hero-meta reveal" style="--delay: 280ms">
+            <div>
+              <dt>Currently building</dt>
+              <dd>Sky Command</dd>
+            </div>
+            <div>
+              <dt>Tools of choice</dt>
+              <dd>Kotlin + Compose</dd>
+            </div>
+            <div>
+              <dt>Main ingredient</dt>
+              <dd>Having fun</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 160ms">
+          <div class="radar-shell">
+            <div class="radar-bar">
+              <span class="live"><i aria-hidden="true"></i> Live scope</span>
+              <span>Sector 09 / Sky Command</span>
+            </div>
+            <div class="radar-stage">
+              <canvas id="radar" role="img" aria-label="Animated air traffic control radar with three planes, dotted flight paths, and a sweeping green beam"></canvas>
+              <span class="radar-corner tl" aria-hidden="true"></span>
+              <span class="radar-corner tr" aria-hidden="true"></span>
+              <span class="radar-corner bl" aria-hidden="true"></span>
+              <span class="radar-corner br" aria-hidden="true"></span>
+            </div>
+            <div class="radar-foot" aria-hidden="true">
+              <div><span>Traffic</span><strong>03</strong></div>
+              <div><span>Runways</span><strong>04</strong></div>
+              <div><span>Fun level</span><strong>100%</strong></div>
+            </div>
+          </div>
+          <p class="radar-hint">Psst — tap the radar to drop a ping.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Games for fun</span><b>✦</b>
+        <span>Small experiments</span><b>✦</b>
+        <span>Procedural art</span><b>✦</b>
+        <span>Playable ideas</span><b>✦</b>
+        <span>Sky Command</span><b>✦</b>
+        <span>Always tinkering</span><b>✦</b>
+        <span>Games for fun</span><b>✦</b>
+        <span>Small experiments</span><b>✦</b>
+        <span>Procedural art</span><b>✦</b>
+        <span>Playable ideas</span><b>✦</b>
+        <span>Sky Command</span><b>✦</b>
+        <span>Always tinkering</span><b>✦</b>
+      </div>
+    </div>
+
+    <section class="section" id="scope">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">01 / On the scope</p>
+          <h2>What I'm building <em>right now</em></h2>
+          <p class="section-sub">A peek at the project currently taking up my tabs.</p>
+        </div>
+
+        <article class="project-card reveal">
+          <div class="project-copy">
+            <div class="project-badges">
+              <span class="badge badge-lime">In development</span>
+              <span class="badge">Android · Kotlin</span>
+            </div>
+            <h3 class="project-title">Sky Command</h3>
+            <p class="project-lede">
+              A top-down air traffic control game where you draw flight paths, line planes up with short runways, and try to keep a busy sky from turning into a very loud mess.
+            </p>
+            <ul class="feature-list">
+              <li><span>01</span>Draw routes with your finger and steer planes toward the runway.</li>
+              <li><span>02</span>Procedural Canvas art — every plane, tree, and building is drawn in code.</li>
+              <li><span>03</span>Built from scratch with 100% Kotlin, Jetpack Compose, and Material 3.</li>
+            </ul>
+            <div class="tag-row" aria-label="Project technologies">
+              <span>Game design</span>
+              <span>Kotlin</span>
+              <span>Jetpack Compose</span>
+              <span>Canvas</span>
+              <span>Procedural art</span>
+            </div>
+            <a class="text-link" href="https://github.com/kethnicholas-web" target="_blank" rel="noopener noreferrer">
+              More experiments on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="project-art">
+            <span class="art-chip art-chip-left">ATC radar · Live</span>
+            <span class="art-chip art-chip-right">Sector 09</span>
+            <svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylized radar map of Sky Command showing runways, waypoints, and planes following a drawn flight path">
+              <defs>
+                <pattern id="map-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+                  <path d="M36 0H0v36" fill="none" stroke="#c9f27b" stroke-opacity=".075" stroke-width="1"/>
+                </pattern>
+                <radialGradient id="map-glow" cx="58%" cy="42%" r="68%">
+                  <stop offset="0" stop-color="#6de3c1" stop-opacity=".12"/>
+                  <stop offset=".55" stop-color="#071613" stop-opacity="0"/>
+                  <stop offset="1" stop-color="#05100e" stop-opacity=".65"/>
+                </radialGradient>
+                <filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="7"/>
+                </filter>
+              </defs>
+
+              <rect width="600" height="560" fill="#071613"/>
+              <rect width="600" height="560" fill="url(#map-grid)"/>
+
+              <!-- Faint terrain and water zones -->
+              <path d="M-20 390 C80 320 135 380 195 340 C255 300 250 210 320 190 C400 168 485 215 620 160 L620 590 L-20 590 Z" fill="#0a211b" stroke="#163a30" stroke-width="2"/>
+              <path d="M385 15 C425 85 510 68 610 118 L610 -10 L360 -10 Z" fill="#0c241d" stroke="#173c31" stroke-width="2"/>
+              <path d="M58 188 C108 138 178 138 212 176 C244 212 220 256 170 268 C116 281 56 264 38 232 C29 216 38 200 58 188 Z" fill="#0b2530" stroke="#1d4b57" stroke-width="2"/>
+              <ellipse cx="118" cy="212" rx="34" ry="12" fill="#10323e" opacity=".8"/>
+              <path d="M370 73 C398 52 446 58 468 86 C485 108 463 134 428 132 C390 130 354 111 358 92 C359 84 363 78 370 73 Z" fill="#0d2b23" stroke="#1b4438" stroke-width="2"/>
+
+              <!-- Subtle taxiways -->
+              <g fill="none" stroke="#a7bfb3" stroke-opacity=".13" stroke-width="4" stroke-linecap="round">
+                <path d="M170 320 C230 355 292 410 366 442 C408 460 454 462 492 448"/>
+                <path d="M420 205 C450 250 468 302 486 355"/>
+              </g>
+
+              <!-- Runway 09 -->
+              <g transform="translate(198 318) rotate(-18)">
+                <rect x="-112" y="-19" width="224" height="38" rx="5" fill="#12251f" stroke="#d5e3dc" stroke-opacity=".35" stroke-width="2"/>
+                <line x1="-92" y1="0" x2="92" y2="0" stroke="#f3f0df" stroke-opacity=".62" stroke-width="2" stroke-dasharray="15 11"/>
+                <g stroke="#f3f0df" stroke-opacity=".72" stroke-width="3" stroke-linecap="round">
+                  <path d="M-103-9h12M-103-3h12M-103 3h12M-103 9h12"/>
+                  <path d="M103-9h-12M103-3h-12M103 3h-12M103 9h-12"/>
+                </g>
+              </g>
+
+              <!-- Short diagonal runway 03 -->
+              <g transform="translate(432 148) rotate(43)">
+                <rect x="-70" y="-14" width="140" height="28" rx="4" fill="#12251f" stroke="#d5e3dc" stroke-opacity=".35" stroke-width="2"/>
+                <line x1="-55" y1="0" x2="55" y2="0" stroke="#f3f0df" stroke-opacity=".55" stroke-width="1.8" stroke-dasharray="10 8"/>
+                <g stroke="#f3f0df" stroke-opacity=".65" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M-63-6h8M-63 0h8M-63 6h8M63-6h-8M63 0h-8M63 6h-8"/>
+                </g>
+              </g>
+
+              <!-- Helipad -->
+              <g transform="translate(484 435)">
+                <circle r="27" fill="#10251f" stroke="#f3f0df" stroke-opacity=".5" stroke-width="2"/>
+                <circle r="20" fill="none" stroke="#c9f27b" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="5 5"/>
+                <path d="M-7-9v18M7-9v18M-7 0h14" stroke="#f3f0df" stroke-width="3.2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Drawn flight path -->
+              <path d="M105 156 L187 128 L285 184 L357 267 L433 306" fill="none" stroke="#c9f27b" stroke-opacity=".16" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M105 156 L187 128 L285 184 L357 267 L433 306" fill="none" stroke="#c9f27b" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="17 12"/>
+              <path d="M105 156 L187 128 L285 184 L357 267 L433 306" fill="none" stroke="#f3f0df" stroke-opacity=".7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 20" stroke-dashoffset="3"/>
+
+              <!-- Waypoints -->
+              <g fill="#071613" stroke="#f3f0df" stroke-width="2.4">
+                <path d="m187 118 10 10-10 10-10-10Z"/>
+                <path d="m285 174 10 10-10 10-10-10Z"/>
+                <path d="m357 257 10 10-10 10-10-10Z"/>
+              </g>
+              <circle cx="105" cy="156" r="15" fill="none" stroke="#ffb454" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 5"/>
+
+              <!-- Runway snap target -->
+              <circle cx="438" cy="312" r="23" fill="none" stroke="#c9f27b" stroke-opacity=".65" stroke-width="2.2" stroke-dasharray="7 7"/>
+              <circle cx="438" cy="312" r="5" fill="#c9f27b"/>
+
+              <!-- Plane following the path -->
+              <circle cx="105" cy="156" r="20" fill="#ffb454" opacity=".2" filter="url(#soft-glow)"/>
+              <g transform="translate(105 156) rotate(-19)">
+                <path d="M18 0-9-11-4 0-9 11Z" fill="#ffb454" stroke="#07110f" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M2 0h7" stroke="#07110f" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+              <rect x="124" y="138" width="58" height="23" rx="6" fill="#07110f" fill-opacity=".82" stroke="#ffb454" stroke-opacity=".38"/>
+              <text x="153" y="154" text-anchor="middle" fill="#ffd59c" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing=".6">SKY 01</text>
+
+              <!-- Second plane crossing airspace -->
+              <circle cx="330" cy="420" r="18" fill="#6de3c1" opacity=".18" filter="url(#soft-glow)"/>
+              <g transform="translate(330 420) rotate(-56)">
+                <path d="M16 0-8-9.5-3.5 0-8 9.5Z" fill="#6de3c1" stroke="#07110f" stroke-width="3" stroke-linejoin="round"/>
+              </g>
+              <path d="M330 420 C292 395 264 368 243 334" fill="none" stroke="#6de3c1" stroke-opacity=".4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 8"/>
+              <rect x="286" y="428" width="58" height="23" rx="6" fill="#07110f" fill-opacity=".82" stroke="#6de3c1" stroke-opacity=".38"/>
+              <text x="315" y="444" text-anchor="middle" fill="#a8f3df" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing=".6">NOVA 2</text>
+
+              <!-- Radar rings overlay -->
+              <circle cx="390" cy="140" r="96" fill="none" stroke="#c9f27b" stroke-opacity=".08" stroke-width="1.5"/>
+              <circle cx="390" cy="140" r="192" fill="none" stroke="#c9f27b" stroke-opacity=".06" stroke-width="1.5"/>
+              <rect width="600" height="560" fill="url(#map-glow)"/>
+            </svg>
+            <div class="art-foot" aria-hidden="true">
+              <span><i></i> Traffic 03</span>
+              <span>Runways 04</span>
+              <span>Fun 100%</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 / How I make things</p>
+          <h2>Small games. <em>Big curiosity.</em></h2>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <span class="principle-num">01</span>
+            <h3>Playable first</h3>
+            <p>A game should feel fun in the first thirty seconds. Everything else can come after that first spark.</p>
+          </article>
+          <article class="principle reveal" style="--delay: 90ms">
+            <span class="principle-num">02</span>
+            <h3>Drawn in code</h3>
+            <p>I like procedural art — shapes, sweeps, and tiny details that make a screen feel alive without a pile of assets.</p>
+          </article>
+          <article class="principle reveal" style="--delay: 180ms">
+            <span class="principle-num">03</span>
+            <h3>Keep it fun</h3>
+            <p>Side projects should feel like play. If an idea stops being exciting, I change the idea — not the fun.</p>
+          </article>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="kicker">03 / Hello there</p>
+            <h2>Made by Nicholas, <em>usually tinkering.</em></h2>
+            <p>
+              I'm Nicholas Keth. I make games for the simple reason that making something playable is the most fun I know. I like tight game loops, chunky readable visuals, and little details that reward you for looking twice.
+            </p>
+            <p>
+              This site is my corner of the internet for sharing whatever I'm building next. Thanks for stopping by — and if you beat my high score, tell me how.
+            </p>
+            <p class="signature">— Nicholas</p>
+          </div>
+
+          <aside class="toolbox reveal" style="--delay: 120ms" aria-label="Tools and interests">
+            <p class="toolbox-title">Toolbox &amp; toys</p>
+            <ul>
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>Canvas &amp; procedural art</li>
+              <li>Game feel</li>
+              <li>UI &amp; motion</li>
+              <li>Android</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+            <div class="toolbox-note">
+              <span class="toolbox-dot" aria-hidden="true"></span>
+              <p>Best ideas usually start with <strong>“what if…?”</strong></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section share-section" id="share">
+      <div class="container">
+        <div class="share-card reveal">
+          <div class="share-copy">
+            <p class="kicker">Pass it on</p>
+            <h2>Know someone who likes games?</h2>
+            <p>Send them this site. It's a public link — no app, no login, just open and look around.</p>
+          </div>
+          <div class="share-actions">
+            <button class="btn btn-dark btn-large" type="button" data-share>
+              Share this site
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="15" cy="4.5" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="5" cy="10" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="15" cy="15.5" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+                <path d="m7 9 6-3.5M7 11l6 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <p class="share-url-label">Or copy the link</p>
+            <div class="copy-field">
+              <code id="site-url">https://kethnicholas-web.github.io/</code>
+              <button class="copy-btn" type="button" data-copy-url aria-label="Copy website URL">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top" aria-label="Nicholas Keth, back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-opacity=".38" stroke-width="1.6"/>
+              <circle cx="16" cy="16" r="5.5" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>
+              <path d="M16 16V5a11 11 0 0 1 9.2 5.4L16 16Z" fill="currentColor" fill-opacity=".28"/>
+              <path d="M16 16l9.2-5.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="20.5" cy="21" r="2.3" fill="#ffb454"/>
+              <circle cx="16" cy="16" r="1.7" fill="#f3f0df"/>
+            </svg>
+          </span>
+          <span class="brand-name">Nicholas Keth</span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#scope">On the scope</a>
+          <a href="#about">About</a>
+          <a href="https://github.com/kethnicholas-web" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p><strong>Nicholas Keth</strong> · Making games for fun.</p>
+        <p>© <span id="year">2026</span> Nicholas Keth · Built with curiosity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
